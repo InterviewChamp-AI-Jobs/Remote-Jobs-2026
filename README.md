@@ -2,9 +2,9 @@
 
 <p align="center"><a href="https://interviewchamp.ai/?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs"><img src="https://interviewchamp.ai/icon.png" width="88" alt="InterviewChamp.AI"></a></p>
 
-Remote roles in every field, from employers' own career pages. **21,339 are live right now.** This list shows the newest 150 posted in the last 7 days and refreshes every few hours.
+Remote roles in every field, from employers' own career pages. **21,329 are live right now.** This list shows the newest 150 posted in the last 7 days and refreshes every few hours.
 
-👉 **See all 21,339, with filters, free and with no login: [interviewchamp.ai/jobs/remote](https://interviewchamp.ai/jobs/remote?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)**
+👉 **See all 21,329, with filters, free and with no login: [interviewchamp.ai/jobs/remote](https://interviewchamp.ai/jobs/remote?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)**
 
 ## Get hired faster with InterviewChamp.AI
 
@@ -32,6 +32,9 @@ Remote roles in every field, from employers' own career pages. **21,339 are live
 
 | Company | Job Title | Location | Work Model | Salary | Date Posted |
 | --- | --- | --- | --- | --- | --- |
+| **[Augmodo](https://jobs.ashbyhq.com/augmodo)** | **[Computer Vision Engineer – Features &amp; Products](https://interviewchamp.ai/jobs/augmodo-computer-vision-engineer-features-products-879425ea-4e62-43f5-a33a-26daf4645df8?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | United States (Remote) | Remote | From $155k | Nov 29 |
+| **[Augmodo](https://jobs.ashbyhq.com/augmodo)** | **[CV Engineer – Edge &amp; Pipeline](https://interviewchamp.ai/jobs/augmodo-cv-engineer-edge-pipeline-1449233a-f9e9-4648-81cd-cafcdef221a8?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | United States (Remote) | Remote | From $160k | Nov 29 |
+| **[Mariner](https://jobs.ashbyhq.com/mariner-careers)** | **[Executive - Retirement to Wealth Strategy](https://interviewchamp.ai/jobs/mariner-careers-executive-retirement-to-wealth-strategy-2244ffd0-eeba-4142-88ca-7ccfa812ec00?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | United States (Remote) | Remote |  | Nov 29 |
 | **[PermitFlow](https://permitflow.com)** | **[Manager, Customer Support](https://interviewchamp.ai/jobs/permitflow-manager-customer-support-08d45471-0427-4024-a3e9-b65142e77bcd?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | New York City, NY (Remote) | Remote | $100k–$125k | Nov 29 |
 | **[SonderMind](https://jobs.ashbyhq.com/Sondermind)** | **[Care Coordinator](https://interviewchamp.ai/jobs/sondermind-care-coordinator-075201b1-cef7-4d7c-8ebc-587ba33bc83b?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | Denver, CO (Remote) | Remote |  | Nov 29 |
 | **[Humanoid](https://jobs.ashbyhq.com/humanoid)** | **[Senior Business Assistant (to the CFO)](https://interviewchamp.ai/jobs/humanoid-senior-business-assistant-to-the-cfo-be484959-b17e-48e7-a698-d4285af2732c?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | US (Remote) | Remote | $81k–$120k | Nov 29 |
@@ -179,10 +182,7 @@ Remote roles in every field, from employers' own career pages. **21,339 are live
 | **[LlamaIndex](https://llamaindex.ai)** | **[GTM Engineer](https://interviewchamp.ai/jobs/llamaindex-gtm-engineer-3e7dfcda-dd8d-47d2-ba6b-7ab5479bfddd?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | San Francisco (Remote) | Remote | $120k–$180k | Nov 26 |
 | **[Perplexity](https://jobs.ashbyhq.com/Perplexity)** | **[Creator &amp; Influencer Marketing Lead](https://interviewchamp.ai/jobs/perplexity-creator-influencer-marketing-lead-9dfec7e8-33eb-490a-af21-263602426826?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | San Francisco (Remote) | Remote | $175k–$225k | Nov 26 |
 | **[Perplexity](https://jobs.ashbyhq.com/Perplexity)** | **[Customer Marketing Manager](https://interviewchamp.ai/jobs/perplexity-customer-marketing-manager-9f9f7f1a-df07-4b40-8e2b-bcf453af6c85?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | San Francisco (Remote) | Remote | $200k–$290k | Nov 26 |
-| **[Ascend Healthcare](https://job-boards.greenhouse.io/ascendhealthcare)** | **[Senior Accountant](https://interviewchamp.ai/jobs/ascendhealthcare-senior-accountant-5309711007?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | Remote | Remote | $80k–$90k | Nov 26 |
-| **[Blink Health](https://blinkhealth.com)** | **[Creative Operations Manager](https://interviewchamp.ai/jobs/blinkhealth-creative-operations-manager-8900626002?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | Remote | Remote |  | Nov 26 |
-| **[Goodparty](https://jobs.ashbyhq.com/goodparty)** | **[Growth Marketer](https://interviewchamp.ai/jobs/goodparty-growth-marketer-445f8392-c97b-452e-873e-6df5839b3506?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | Remote (United States) | Remote | $120k–$145k | Nov 26 |
 
 More lists: [Remote Software Engineer Jobs](https://github.com/InterviewChamp-AI-Jobs/Remote-Software-Engineer-Jobs-2026) · [Software Engineer Jobs](https://github.com/InterviewChamp-AI-Jobs/Software-Engineer-Jobs-2026) · [New Grad and Entry-Level Jobs](https://github.com/InterviewChamp-AI-Jobs/New-Grad-Jobs-2026) · [Internships](https://github.com/InterviewChamp-AI-Jobs/Internships-2026)
 
-Updated 2026-11-29 07:44 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
+Updated 2026-11-29 17:59 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
