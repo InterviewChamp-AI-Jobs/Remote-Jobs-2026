@@ -2,9 +2,9 @@
 
 <p align="center"><a href="https://interviewchamp.ai/?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs"><img src="https://interviewchamp.ai/icon.png" width="88" alt="InterviewChamp.AI"></a></p>
 
-Remote roles in every field, from employers' own career pages. **22,488 are live right now.** This list shows the newest 150 posted in the last 7 days and refreshes every few hours.
+Remote roles in every field, from employers' own career pages. **22,486 are live right now.** This list shows the newest 150 posted in the last 7 days and refreshes every few hours.
 
-👉 **See all 22,488, with filters, free and with no login: [interviewchamp.ai/jobs/remote](https://interviewchamp.ai/jobs/remote?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)**
+👉 **See all 22,486, with filters, free and with no login: [interviewchamp.ai/jobs/remote](https://interviewchamp.ai/jobs/remote?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)**
 
 ## Get hired faster with InterviewChamp.AI
 
@@ -32,6 +32,11 @@ Remote roles in every field, from employers' own career pages. **22,488 are live
 
 | Company | Job Title | Location | Work Model | Salary | Date Posted |
 | --- | --- | --- | --- | --- | --- |
+| **[Clera](https://jobs.ashbyhq.com/Clera)** | **[Senior Mobile Engineer](https://interviewchamp.ai/jobs/clera-senior-mobile-engineer-28be9874-f93e-45f5-a2c4-1c6ec24fc82e?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | remote | Remote | $120k | Dec 19 |
+| **[Clera](https://jobs.ashbyhq.com/Clera)** | **[Senior Backend Engineer, Real-time Data](https://interviewchamp.ai/jobs/clera-senior-backend-engineer-real-time-data-1dfba7fb-6a1b-4eb4-bd3c-351af3c38a89?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | remote | Remote | $120k | Dec 19 |
+| **[Cerebras](https://jobs.ashbyhq.com/cerebras)** | **[Staff RTL Design Engineer](https://interviewchamp.ai/jobs/cerebras-staff-rtl-design-engineer-673ff1e3-dce2-4d0e-8601-a9c8103ad053?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | Sunnyvale, CA (Remote) | Remote | $200k–$260k | Dec 19 |
+| **[Clera](https://jobs.ashbyhq.com/Clera)** | **[Technical Program Manager, Product and Research](https://interviewchamp.ai/jobs/clera-technical-program-manager-product-and-research-9f943409-db48-4193-995c-c1974663c1fc?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | Palo Alto (Remote) | Remote | $250k–$500k | Dec 19 |
+| **[DEPT®](https://job-boards.greenhouse.io/dept)** | **[Freelance Principal, B2B Copywriting - ABM](https://interviewchamp.ai/jobs/dept-freelance-principal-b2b-copywriting-abm-8504736?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | US - Remote | Remote |  | Dec 19 |
 | **[OLIPOP](https://job-boards.greenhouse.io/olipop)** | **[Sr. Analyst, Commercial Finance](https://interviewchamp.ai/jobs/olipop-sr-analyst-commercial-finance-8239756003?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | Remote | Remote | $100k–$120k | Dec 19 |
 | **[Magical Beginnings](https://jobs.lever.co/magicalbeginningslc)** | **[Admissions Manager](https://interviewchamp.ai/jobs/magicalbeginningslc-admissions-manager-17a4bc77-887c-42c1-bdbe-e587463c155b?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | Massachusetts (Remote) | Remote | $75k–$80k | Dec 19 |
 | **[MGT Insurance](https://jobs.ashbyhq.com/mgtinsurance)** | **[E&amp;S Underwriter](https://interviewchamp.ai/jobs/mgtinsurance-e-s-underwriter-34f81720-8c5f-443c-b72e-34f358a4ea82?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | Madison, WI (Remote) | Remote | $80k–$124k | Dec 19 |
@@ -177,12 +182,7 @@ Remote roles in every field, from employers' own career pages. **22,488 are live
 | **[Socure](https://socure.com)** | **[Executive Assistant/Program Manager](https://interviewchamp.ai/jobs/socure-executive-assistant-program-manager-a58029a4-786f-4ae8-a3c5-632631f68e35?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | Remote - USA | Remote | $85k–$130k | Dec 18 |
 | **[Cohere](https://cohere.com)** | **[Senior Specialist, Developer Marketing](https://interviewchamp.ai/jobs/cohere-senior-specialist-developer-marketing-a93438a6-e299-4c39-b603-9143f283989f?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | New York (Remote) | Remote | $115k–$200k | Dec 18 |
 | **[Voltai](https://jobs.ashbyhq.com/voltai.careers)** | **[Partnerships](https://interviewchamp.ai/jobs/voltai-careers-partnerships-4e8d79b3-469f-4bfc-a71c-34dd8d9a33ef?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | Palo Alto Office (Remote) | Remote |  | Dec 18 |
-| **[First Due](https://job-boards.greenhouse.io/localitymediallcdbafirstdue)** | **[Senior Cloud &amp; Infrastructure Security Engineer](https://interviewchamp.ai/jobs/localitymediallcdbafirstdue-senior-cloud-infrastructure-security-engineer-4556174009?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | Remote - US Only | Remote | From $170k | Dec 18 |
-| **[First Due](https://job-boards.greenhouse.io/localitymediallcdbafirstdue)** | **[Senior Security Operations &amp; Detection Engineer](https://interviewchamp.ai/jobs/localitymediallcdbafirstdue-senior-security-operations-detection-engineer-4556201009?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | Remote - US Only | Remote | From $160k | Dec 18 |
-| **[First Due](https://job-boards.greenhouse.io/localitymediallcdbafirstdue)** | **[Senior Application Security Engineer](https://interviewchamp.ai/jobs/localitymediallcdbafirstdue-senior-application-security-engineer-4556131009?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | Remote - US Only | Remote | From $170k | Dec 18 |
-| **[Xenon](https://jobs.ashbyhq.com/xenon)** | **[Regional Business Director, Southwest](https://interviewchamp.ai/jobs/xenon-regional-business-director-southwest-ee85e1ea-eb53-46fe-945a-b217b9044adf?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | United States (Remote) | Remote | $240k–$265k | Dec 18 |
-| **[Notable](https://jobs.ashbyhq.com/notable)** | **[Senior Security Analyst](https://interviewchamp.ai/jobs/notable-senior-security-analyst-87624b37-e09f-4a0b-b9e3-0d23839ae5e9?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | Remote USA | Remote | $156k–$195k | Dec 18 |
 
 More lists: [Remote Software Engineer Jobs](https://github.com/InterviewChamp-AI-Jobs/Remote-Software-Engineer-Jobs-2026) · [Software Engineer Jobs](https://github.com/InterviewChamp-AI-Jobs/Software-Engineer-Jobs-2026) · [New Grad and Entry-Level Jobs](https://github.com/InterviewChamp-AI-Jobs/New-Grad-Jobs-2026) · [Internships](https://github.com/InterviewChamp-AI-Jobs/Internships-2026)
 
-Updated 2026-12-19 17:12 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
+Updated 2026-12-19 21:31 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
