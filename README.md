@@ -2,9 +2,9 @@
 
 <p align="center"><a href="https://interviewchamp.ai/?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs"><img src="https://interviewchamp.ai/icon.png" width="88" alt="InterviewChamp.AI"></a></p>
 
-Remote roles in every field, from employers' own career pages. **22,398 are live right now.** This list shows the newest 150 posted in the last 7 days and refreshes every few hours.
+Remote roles in every field, from employers' own career pages. **22,455 are live right now.** This list shows the newest 150 posted in the last 7 days and refreshes every few hours.
 
-👉 **See all 22,398, with filters, free and with no login: [interviewchamp.ai/jobs/remote](https://interviewchamp.ai/jobs/remote?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)**
+👉 **See all 22,455, with filters, free and with no login: [interviewchamp.ai/jobs/remote](https://interviewchamp.ai/jobs/remote?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)**
 
 ## Get hired faster with InterviewChamp.AI
 
@@ -32,6 +32,7 @@ Remote roles in every field, from employers' own career pages. **22,398 are live
 
 | Company | Job Title | Location | Work Model | Salary | Date Posted |
 | --- | --- | --- | --- | --- | --- |
+| **[The Studio](https://jobs.ashbyhq.com/the-studio)** | **[UTOPIA Mentor](https://interviewchamp.ai/jobs/the-studio-utopia-mentor-ccb09b81-d9b9-4bfb-a62b-a8fdfbfc1c69?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | worldwide (Remote) | Remote |  | Dec 20 |
 | **[Nightingale Education Group](https://job-boards.greenhouse.io/nightingalecollege)** | **[Assistant Vice President, Academic Affairs](https://interviewchamp.ai/jobs/nightingalecollege-assistant-vice-president-academic-affairs-4561163009?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | Remote | Remote | $150k–$160k | Dec 20 |
 | **[Clera](https://jobs.ashbyhq.com/Clera)** | **[Senior Product Engineer](https://interviewchamp.ai/jobs/clera-senior-product-engineer-6cf8a6d4-7abb-4112-bc42-2c55ec37daf7?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | remote | Remote | $150k–$240k | Dec 19 |
 | **[Learning Network](https://job-boards.greenhouse.io/learningnetwork)** | **[Senior Instructional Manager](https://interviewchamp.ai/jobs/learningnetwork-senior-instructional-manager-4561143009?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | Remote; Work From Home | Remote | $90k–$110k | Dec 19 |
@@ -157,7 +158,6 @@ Remote roles in every field, from employers' own career pages. **22,398 are live
 | **[Quindar](https://jobs.ashbyhq.com/quindar)** | **[Database Engineer](https://interviewchamp.ai/jobs/quindar-database-engineer-6710dedf-ddd0-4568-8e02-ca6739a48feb?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | Denver, CO (Remote) | Remote | $180k–$200k | Dec 18 |
 | **[Reliant](https://job-boards.greenhouse.io/reliant)** | **[Client Success Manager](https://interviewchamp.ai/jobs/reliant-client-success-manager-5481881008?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | United States - Remote | Remote | $80k–$90k | Dec 18 |
 | **[Rxvantage](https://jobs.ashbyhq.com/rxvantage)** | **[Associate Marketing Manager, Events](https://interviewchamp.ai/jobs/rxvantage-associate-marketing-manager-events-c4f436f6-e52a-4b90-9bb8-6cefb89d4180?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | Remote- US | Remote |  | Dec 18 |
-| **[Seed](https://job-boards.greenhouse.io/seed)** | **[Strategy &amp; Operations Associate](https://interviewchamp.ai/jobs/seed-strategy-operations-associate-8239177003?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | Remote | Remote |  | Dec 18 |
 | **[Wing](https://jobs.lever.co/getwingapp)** | **[Senior Paid Media Specialist, Google Ads](https://interviewchamp.ai/jobs/getwingapp-senior-paid-media-specialist-google-ads-f14e19c0-0d13-48a0-89dc-f8a4bc6f4111?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | Irvine, California (Remote) | Remote | $110k–$130k | Dec 18 |
 | **[Counterpart](https://job-boards.greenhouse.io/counterpart)** | **[Director, General Liability](https://interviewchamp.ai/jobs/counterpart-director-general-liability-4764953005?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | Remote | Remote | $220k–$260k | Dec 18 |
 | **[Wing](https://jobs.lever.co/getwingapp)** | **[Senior Paid Media Specialist, Google Ads](https://interviewchamp.ai/jobs/getwingapp-senior-paid-media-specialist-google-ads-c2c8f7f5-e94d-457e-848d-7c50f2c01d68?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | San Francisco (Remote) | Remote | $110k–$130k | Dec 18 |
@@ -185,4 +185,4 @@ Remote roles in every field, from employers' own career pages. **22,398 are live
 
 More lists: [Remote Software Engineer Jobs](https://github.com/InterviewChamp-AI-Jobs/Remote-Software-Engineer-Jobs-2026) · [Software Engineer Jobs](https://github.com/InterviewChamp-AI-Jobs/Software-Engineer-Jobs-2026) · [New Grad and Entry-Level Jobs](https://github.com/InterviewChamp-AI-Jobs/New-Grad-Jobs-2026) · [Internships](https://github.com/InterviewChamp-AI-Jobs/Internships-2026)
 
-Updated 2026-12-20 05:22 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
+Updated 2026-12-20 12:41 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
