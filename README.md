@@ -2,9 +2,9 @@
 
 <p align="center"><a href="https://interviewchamp.ai/?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs"><img src="https://interviewchamp.ai/icon.png" width="88" alt="InterviewChamp.AI"></a></p>
 
-Remote roles in every field, from employers' own career pages. **22,486 are live right now.** This list shows the newest 150 posted in the last 7 days and refreshes every few hours.
+Remote roles in every field, from employers' own career pages. **22,398 are live right now.** This list shows the newest 150 posted in the last 7 days and refreshes every few hours.
 
-👉 **See all 22,486, with filters, free and with no login: [interviewchamp.ai/jobs/remote](https://interviewchamp.ai/jobs/remote?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)**
+👉 **See all 22,398, with filters, free and with no login: [interviewchamp.ai/jobs/remote](https://interviewchamp.ai/jobs/remote?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)**
 
 ## Get hired faster with InterviewChamp.AI
 
@@ -32,10 +32,12 @@ Remote roles in every field, from employers' own career pages. **22,486 are live
 
 | Company | Job Title | Location | Work Model | Salary | Date Posted |
 | --- | --- | --- | --- | --- | --- |
+| **[Nightingale Education Group](https://job-boards.greenhouse.io/nightingalecollege)** | **[Assistant Vice President, Academic Affairs](https://interviewchamp.ai/jobs/nightingalecollege-assistant-vice-president-academic-affairs-4561163009?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | Remote | Remote | $150k–$160k | Dec 20 |
+| **[Clera](https://jobs.ashbyhq.com/Clera)** | **[Senior Product Engineer](https://interviewchamp.ai/jobs/clera-senior-product-engineer-6cf8a6d4-7abb-4112-bc42-2c55ec37daf7?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | remote | Remote | $150k–$240k | Dec 19 |
+| **[Learning Network](https://job-boards.greenhouse.io/learningnetwork)** | **[Senior Instructional Manager](https://interviewchamp.ai/jobs/learningnetwork-senior-instructional-manager-4561143009?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | Remote; Work From Home | Remote | $90k–$110k | Dec 19 |
 | **[Clera](https://jobs.ashbyhq.com/Clera)** | **[Senior Mobile Engineer](https://interviewchamp.ai/jobs/clera-senior-mobile-engineer-28be9874-f93e-45f5-a2c4-1c6ec24fc82e?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | remote | Remote | $120k | Dec 19 |
 | **[Clera](https://jobs.ashbyhq.com/Clera)** | **[Senior Backend Engineer, Real-time Data](https://interviewchamp.ai/jobs/clera-senior-backend-engineer-real-time-data-1dfba7fb-6a1b-4eb4-bd3c-351af3c38a89?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | remote | Remote | $120k | Dec 19 |
 | **[Cerebras](https://jobs.ashbyhq.com/cerebras)** | **[Staff RTL Design Engineer](https://interviewchamp.ai/jobs/cerebras-staff-rtl-design-engineer-673ff1e3-dce2-4d0e-8601-a9c8103ad053?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | Sunnyvale, CA (Remote) | Remote | $200k–$260k | Dec 19 |
-| **[Clera](https://jobs.ashbyhq.com/Clera)** | **[Technical Program Manager, Product and Research](https://interviewchamp.ai/jobs/clera-technical-program-manager-product-and-research-9f943409-db48-4193-995c-c1974663c1fc?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | Palo Alto (Remote) | Remote | $250k–$500k | Dec 19 |
 | **[DEPT®](https://job-boards.greenhouse.io/dept)** | **[Freelance Principal, B2B Copywriting - ABM](https://interviewchamp.ai/jobs/dept-freelance-principal-b2b-copywriting-abm-8504736?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | US - Remote | Remote |  | Dec 19 |
 | **[OLIPOP](https://job-boards.greenhouse.io/olipop)** | **[Sr. Analyst, Commercial Finance](https://interviewchamp.ai/jobs/olipop-sr-analyst-commercial-finance-8239756003?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | Remote | Remote | $100k–$120k | Dec 19 |
 | **[Magical Beginnings](https://jobs.lever.co/magicalbeginningslc)** | **[Admissions Manager](https://interviewchamp.ai/jobs/magicalbeginningslc-admissions-manager-17a4bc77-887c-42c1-bdbe-e587463c155b?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | Massachusetts (Remote) | Remote | $75k–$80k | Dec 19 |
@@ -180,9 +182,7 @@ Remote roles in every field, from employers' own career pages. **22,486 are live
 | **[Plaid](https://plaid.com)** | **[Engineering Manager - Account Verification](https://interviewchamp.ai/jobs/plaid-engineering-manager-account-verification-4ecc8b0c-1e2c-4d25-90ac-5d3a516af078?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | New York City Office (Remote) | Remote | $216k–$329.4k | Dec 18 |
 | **[Workingfamilies](https://jobs.lever.co/workingfamilies)** | **[Inland Empire &amp; Orange County Political Lead](https://interviewchamp.ai/jobs/workingfamilies-inland-empire-orange-county-political-lead-c5a55964-2a3f-45b4-9639-c18a16957631?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | Inland Empire (CA) (Remote) | Remote | $83.5k–$110.6k | Dec 18 |
 | **[Socure](https://socure.com)** | **[Executive Assistant/Program Manager](https://interviewchamp.ai/jobs/socure-executive-assistant-program-manager-a58029a4-786f-4ae8-a3c5-632631f68e35?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | Remote - USA | Remote | $85k–$130k | Dec 18 |
-| **[Cohere](https://cohere.com)** | **[Senior Specialist, Developer Marketing](https://interviewchamp.ai/jobs/cohere-senior-specialist-developer-marketing-a93438a6-e299-4c39-b603-9143f283989f?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | New York (Remote) | Remote | $115k–$200k | Dec 18 |
-| **[Voltai](https://jobs.ashbyhq.com/voltai.careers)** | **[Partnerships](https://interviewchamp.ai/jobs/voltai-careers-partnerships-4e8d79b3-469f-4bfc-a71c-34dd8d9a33ef?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | Palo Alto Office (Remote) | Remote |  | Dec 18 |
 
 More lists: [Remote Software Engineer Jobs](https://github.com/InterviewChamp-AI-Jobs/Remote-Software-Engineer-Jobs-2026) · [Software Engineer Jobs](https://github.com/InterviewChamp-AI-Jobs/Software-Engineer-Jobs-2026) · [New Grad and Entry-Level Jobs](https://github.com/InterviewChamp-AI-Jobs/New-Grad-Jobs-2026) · [Internships](https://github.com/InterviewChamp-AI-Jobs/Internships-2026)
 
-Updated 2026-12-19 21:31 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
+Updated 2026-12-20 05:22 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
