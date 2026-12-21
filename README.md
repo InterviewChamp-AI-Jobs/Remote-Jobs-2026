@@ -2,9 +2,9 @@
 
 <p align="center"><a href="https://interviewchamp.ai/?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs"><img src="https://interviewchamp.ai/icon.png" width="88" alt="InterviewChamp.AI"></a></p>
 
-Remote roles in every field, from employers' own career pages. **22,392 are live right now.** This list shows the newest 150 posted in the last 7 days and refreshes every few hours.
+Remote roles in every field, from employers' own career pages. **22,338 are live right now.** This list shows the newest 150 posted in the last 7 days and refreshes every few hours.
 
-👉 **See all 22,392, with filters, free and with no login: [interviewchamp.ai/jobs/remote](https://interviewchamp.ai/jobs/remote?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)**
+👉 **See all 22,338, with filters, free and with no login: [interviewchamp.ai/jobs/remote](https://interviewchamp.ai/jobs/remote?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)**
 
 ## Get hired faster with InterviewChamp.AI
 
@@ -32,6 +32,13 @@ Remote roles in every field, from employers' own career pages. **22,392 are live
 
 | Company | Job Title | Location | Work Model | Salary | Date Posted |
 | --- | --- | --- | --- | --- | --- |
+| **[Videa.ai](https://jobs.ashbyhq.com/videa.ai)** | **[Business Recruiter](https://interviewchamp.ai/jobs/videa-ai-business-recruiter-30cbf93f-12eb-4c68-94e1-206430ae1e68?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | NYC/Boston/Remote | Remote |  | Dec 20 |
+| **[Rainforest Pay](https://jobs.ashbyhq.com/rainforest-pay)** | **[Software Engineer - Risk Team](https://interviewchamp.ai/jobs/rainforest-pay-software-engineer-risk-team-29bf40f3-43af-4117-965e-5c3ed022c521?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | Atlanta HQ (Remote) | Remote |  | Dec 20 |
+| **[Rainforest Pay](https://jobs.ashbyhq.com/rainforest-pay)** | **[Software Engineer - Experience Team](https://interviewchamp.ai/jobs/rainforest-pay-software-engineer-experience-team-d1d92678-033d-45a8-a3b1-e8caecdb5c5a?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | Atlanta HQ (Remote) | Remote |  | Dec 20 |
+| **[Human Interest](https://job-boards.greenhouse.io/humaninterest)** | **[Customer Success Advocate](https://interviewchamp.ai/jobs/humaninterest-customer-success-advocate-8502268?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | United States, Remote | Remote | $60k–$65k | Dec 20 |
+| **[Human Interest](https://job-boards.greenhouse.io/humaninterest)** | **[Advisor Sales Executive](https://interviewchamp.ai/jobs/humaninterest-advisor-sales-executive-8499548?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | United States, Remote | Remote | $85k–$90k | Dec 20 |
+| **[Zeneducate](https://jobs.lever.co/zeneducate)** | **[Workers' Compensation Coordinator](https://interviewchamp.ai/jobs/zeneducate-workers-compensation-coordinator-5c5c768c-8693-4755-82e3-3315af9e4b55?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | United States - Remote | Remote | $60k | Dec 20 |
+| **[Natera](https://job-boards.greenhouse.io/natera)** | **[Associate Director, RWD Analytics – Spatial Transcriptomics &amp; Reverse Translation](https://interviewchamp.ai/jobs/natera-associate-director-rwd-analytics-spatial-transcriptomics-reverse-translation-6291603004?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | US Remote | Remote | $177.8k–$222.2k | Dec 20 |
 | **[Seneca Holdings](https://senecaholdings.com)** | **[IT Junior Developer](https://interviewchamp.ai/jobs/shinvestmentsllc-it-junior-developer-4766149005?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | Remote | Remote |  | Dec 20 |
 | **[Natera](https://job-boards.greenhouse.io/natera)** | **[Associate Director / Director, Strategy, Competitive Intelligence and Business Operations, Molecular Therapeutics](https://interviewchamp.ai/jobs/natera-associate-director-director-strategy-competitive-intelligence-and-business-operations-molecular-therapeutics-6297477004?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | US Remote | Remote | $193.6k–$242k | Dec 20 |
 | **[Clera](https://jobs.ashbyhq.com/Clera)** | **[Forward Deployed Engineer](https://interviewchamp.ai/jobs/clera-forward-deployed-engineer-d710aad2-d6cf-40a7-b856-44658d159387?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | New York (Remote) | Remote |  | Dec 20 |
@@ -175,14 +182,7 @@ Remote roles in every field, from employers' own career pages. **22,392 are live
 | **[Energy Solutions - USA](https://job-boards.greenhouse.io/energysolutions)** | **[Director of Enterprise and Program Risk](https://interviewchamp.ai/jobs/energysolutions-director-of-enterprise-and-program-risk-5321093007?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | Remote - US | Remote | $145k–$180k | Dec 18 |
 | **[Ifsnexusblack](https://jobs.ashbyhq.com/ifsnexusblack)** | **[AI Engineer](https://interviewchamp.ai/jobs/ifsnexusblack-ai-engineer-72407876-319f-4a03-9632-58af444a9821?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | United States (Remote) | Remote | $175k–$220k | Dec 18 |
 | **[Neo4j](https://neo4j.com)** | **[Solutions Engineer](https://interviewchamp.ai/jobs/neo4j-solutions-engineer-4737575006?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | Remote\: West Coast US | Remote | $200k–$225k | Dec 18 |
-| **[Fama Technologies Inc](https://jobs.ashbyhq.com/fama-technologies-inc)** | **[Content Marketing Manager](https://interviewchamp.ai/jobs/fama-technologies-inc-content-marketing-manager-c76969f1-c6d2-4acf-94dc-b1df2cabe903?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | Remote-US | Remote | $80k–$95k | Dec 18 |
-| **[Eleostech](https://jobs.lever.co/eleostech)** | **[Account Executive](https://interviewchamp.ai/jobs/eleostech-account-executive-791c9e5f-7cbe-44f2-829a-1702f9aad2e7?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | United States (Remote) | Remote | $80k–$110k | Dec 18 |
-| **[8am](https://www.8am.com)** | **[Benefits Specialist](https://interviewchamp.ai/jobs/affinipay1-benefits-specialist-4737541006?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | Remote - US | Remote |  | Dec 18 |
-| **[Motive](https://motive.com)** | **[Field Engineer](https://interviewchamp.ai/jobs/gomotive-field-engineer-8979005002?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | United States - Remote | Remote | $75k–$87k | Dec 18 |
-| **[Coinbase](https://www.coinbase.com)** | **[People Operations Associate Generalist](https://interviewchamp.ai/jobs/coinbase-people-operations-associate-generalist-8501912?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | Remote - USA | Remote | $87.6k–$103k | Dec 18 |
-| **[ecoATM \| Gazelle](https://job-boards.greenhouse.io/ecoatmgazelle)** | **[Anaplan Administrator](https://interviewchamp.ai/jobs/ecoatmgazelle-anaplan-administrator-5511685008?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | Remote | Remote |  | Dec 18 |
-| **[Turquoise Health](https://jobs.ashbyhq.com/turquoise-health)** | **[Key Accounts Director, Life Sciences](https://interviewchamp.ai/jobs/turquoise-health-key-accounts-director-life-sciences-8827d3df-eb93-4abf-a709-62e5bfc3a2f2?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | Remote | Remote | $191k–$250k | Dec 18 |
 
 More lists: [Remote Software Engineer Jobs](https://github.com/InterviewChamp-AI-Jobs/Remote-Software-Engineer-Jobs-2026) · [Software Engineer Jobs](https://github.com/InterviewChamp-AI-Jobs/Software-Engineer-Jobs-2026) · [New Grad and Entry-Level Jobs](https://github.com/InterviewChamp-AI-Jobs/New-Grad-Jobs-2026) · [Internships](https://github.com/InterviewChamp-AI-Jobs/Internships-2026)
 
-Updated 2026-12-20 19:25 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
+Updated 2026-12-21 00:31 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
