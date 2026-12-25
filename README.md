@@ -2,9 +2,9 @@
 
 <p align="center"><a href="https://interviewchamp.ai/?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs"><img src="https://interviewchamp.ai/icon.png" width="88" alt="InterviewChamp.AI"></a></p>
 
-Remote roles in every field, from employers' own career pages. **21,943 are live right now.** This list shows the newest 150 posted in the last 7 days and refreshes every few hours.
+Remote roles in every field, from employers' own career pages. **21,917 are live right now.** This list shows the newest 150 posted in the last 7 days and refreshes every few hours.
 
-👉 **See all 21,943, with filters, free and with no login: [interviewchamp.ai/jobs/remote](https://interviewchamp.ai/jobs/remote?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)**
+👉 **See all 21,917, with filters, free and with no login: [interviewchamp.ai/jobs/remote](https://interviewchamp.ai/jobs/remote?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)**
 
 ## Get hired faster with InterviewChamp.AI
 
@@ -32,6 +32,8 @@ Remote roles in every field, from employers' own career pages. **21,943 are live
 
 | Company | Job Title | Location | Work Model | Salary | Date Posted |
 | --- | --- | --- | --- | --- | --- |
+| **[Tyson &amp; Mendes LLP](https://job-boards.greenhouse.io/tysonmendesllp)** | **[Senior Counsel](https://interviewchamp.ai/jobs/tysonmendesllp-senior-counsel-5520202008?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | California (Remote) | Remote | $160k–$190k | Dec 25 |
+| **[BRINC](https://brinc.io)** | **[Account Executive, Fire/EMS](https://interviewchamp.ai/jobs/brinc-account-executive-fire-ems-c889bede-9d41-41c2-9f20-2d0c0bf0cac1?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | Remote (Select Territories, USA) | Remote | $80k–$160k | Dec 25 |
 | **[Meadow](https://jobs.ashbyhq.com/Meadow)** | **[GRC &amp; Security Lead](https://interviewchamp.ai/jobs/meadow-grc-security-lead-74a6403c-cb9f-40c3-9617-36928b81834e?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | United States (Remote) | Remote | $150.5k–$197k | Dec 24 |
 | **[Baseten](https://baseten.com)** | **[Brand Designer](https://interviewchamp.ai/jobs/baseten-brand-designer-49ca4009-751f-456d-8506-16190e4b5ff7?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | San Francisco (Remote) | Remote | $190k–$240k | Dec 24 |
 | **[M7health](https://jobs.ashbyhq.com/m7health)** | **[Product Marketing Manager](https://interviewchamp.ai/jobs/m7health-product-marketing-manager-ed99d784-5fc7-4639-a411-f6d328c07d5e?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | New York City (Remote) | Remote | $143k–$176k | Dec 24 |
@@ -180,9 +182,7 @@ Remote roles in every field, from employers' own career pages. **21,943 are live
 | **[OpenLoop Health](https://jobs.ashbyhq.com/openloophealth)** | **[Manager, Supply Planning](https://interviewchamp.ai/jobs/openloophealth-manager-supply-planning-83922269-a0c9-423d-a03a-f83c3ca5c196?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | United States - Remote | Remote |  | Dec 23 |
 | **[OpenLoop Health](https://jobs.ashbyhq.com/openloophealth)** | **[Manager, Demand Planning](https://interviewchamp.ai/jobs/openloophealth-manager-demand-planning-b00bbac3-a0f4-4135-851a-835cd6ad5f10?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | United States - Remote | Remote |  | Dec 23 |
 | **[Sofarocean](https://jobs.ashbyhq.com/sofarocean)** | **[Design Engineer](https://interviewchamp.ai/jobs/sofarocean-design-engineer-600a161b-4871-4afb-a203-8cb9550b45a9?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | Bay Area (Remote) | Remote | $150k–$190k | Dec 23 |
-| **[Grindr Llc](https://jobs.ashbyhq.com/Grindr%20LLC)** | **[Senior Visual Designer](https://interviewchamp.ai/jobs/grindr-llc-senior-visual-designer-3293b693-4f2c-48f8-b04e-a7d086f61039?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | Los Angeles (Remote) | Remote | $97.5k–$130k | Dec 23 |
-| **[SentinelOne](https://www.sentinelone.com)** | **[Legal Intern](https://interviewchamp.ai/jobs/sentinellabs-legal-intern-8236578003?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | United States - Remote | Remote |  | Dec 23 |
 
 More lists: [Remote Software Engineer Jobs](https://github.com/InterviewChamp-AI-Jobs/Remote-Software-Engineer-Jobs-2026) · [Software Engineer Jobs](https://github.com/InterviewChamp-AI-Jobs/Software-Engineer-Jobs-2026) · [New Grad and Entry-Level Jobs](https://github.com/InterviewChamp-AI-Jobs/New-Grad-Jobs-2026) · [Internships](https://github.com/InterviewChamp-AI-Jobs/Internships-2026)
 
-Updated 2026-12-25 01:28 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
+Updated 2026-12-25 10:51 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
