@@ -2,9 +2,9 @@
 
 <p align="center"><a href="https://interviewchamp.ai/?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs"><img src="https://interviewchamp.ai/icon.png" width="88" alt="InterviewChamp.AI"></a></p>
 
-Remote roles in every field, from employers' own career pages. **21,917 are live right now.** This list shows the newest 150 posted in the last 7 days and refreshes every few hours.
+Remote roles in every field, from employers' own career pages. **21,922 are live right now.** This list shows the newest 150 posted in the last 7 days and refreshes every few hours.
 
-👉 **See all 21,917, with filters, free and with no login: [interviewchamp.ai/jobs/remote](https://interviewchamp.ai/jobs/remote?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)**
+👉 **See all 21,922, with filters, free and with no login: [interviewchamp.ai/jobs/remote](https://interviewchamp.ai/jobs/remote?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)**
 
 ## Get hired faster with InterviewChamp.AI
 
@@ -32,6 +32,9 @@ Remote roles in every field, from employers' own career pages. **21,917 are live
 
 | Company | Job Title | Location | Work Model | Salary | Date Posted |
 | --- | --- | --- | --- | --- | --- |
+| **[Clera](https://jobs.ashbyhq.com/Clera)** | **[Founding Engineer](https://interviewchamp.ai/jobs/clera-founding-engineer-abfc7dc7-40fe-46a5-956b-58a9be7ed1ad?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | New York (Remote) | Remote | $156k–$182k | Dec 25 |
+| **[Clera](https://jobs.ashbyhq.com/Clera)** | **[Corporate Human Resources Manager](https://interviewchamp.ai/jobs/clera-corporate-human-resources-manager-cbf72c9c-2121-4d2c-bf6d-6fb402096341?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | Pittsburgh (Remote) | Remote | $100k–$110k | Dec 25 |
+| **[Clera](https://jobs.ashbyhq.com/Clera)** | **[Strategic Account Executive, Data Center Liquid Cooling](https://interviewchamp.ai/jobs/clera-strategic-account-executive-data-center-liquid-cooling-03ef32b7-08a7-47bf-ab59-fb0bc8cfb80f?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | United States (Remote) | Remote | $140k–$170k | Dec 25 |
 | **[Tyson &amp; Mendes LLP](https://job-boards.greenhouse.io/tysonmendesllp)** | **[Senior Counsel](https://interviewchamp.ai/jobs/tysonmendesllp-senior-counsel-5520202008?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | California (Remote) | Remote | $160k–$190k | Dec 25 |
 | **[BRINC](https://brinc.io)** | **[Account Executive, Fire/EMS](https://interviewchamp.ai/jobs/brinc-account-executive-fire-ems-c889bede-9d41-41c2-9f20-2d0c0bf0cac1?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | Remote (Select Territories, USA) | Remote | $80k–$160k | Dec 25 |
 | **[Meadow](https://jobs.ashbyhq.com/Meadow)** | **[GRC &amp; Security Lead](https://interviewchamp.ai/jobs/meadow-grc-security-lead-74a6403c-cb9f-40c3-9617-36928b81834e?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | United States (Remote) | Remote | $150.5k–$197k | Dec 24 |
@@ -74,10 +77,7 @@ Remote roles in every field, from employers' own career pages. **21,917 are live
 | **[Jerry](https://jobs.ashbyhq.com/Jerry.ai)** | **[Product Manager II, Core Product](https://interviewchamp.ai/jobs/jerry-ai-product-manager-ii-core-product-471af484-8386-4a80-8028-ae3d52ba8025?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | Palo Alto, California (Remote) | Remote | $140k–$180k | Dec 24 |
 | **[Jerry](https://jobs.ashbyhq.com/Jerry.ai)** | **[People Operations Generalist](https://interviewchamp.ai/jobs/jerry-ai-people-operations-generalist-954a4fb4-49d9-4c1d-aafd-5aed255e879b?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | Palo Alto, California (Remote) | Remote | $80k–$100k | Dec 24 |
 | **[Datavant](https://www.datavant.com)** | **[Associate General Counsel, Life Sciences Division](https://interviewchamp.ai/jobs/datavant2-associate-general-counsel-life-sciences-division-5518869008?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | Remote - United States | Remote | $263k–$318k | Dec 24 |
-| **[Clera](https://jobs.ashbyhq.com/Clera)** | **[Senior Technical Sales Lead, Life Sciences](https://interviewchamp.ai/jobs/clera-senior-technical-sales-lead-life-sciences-cec35cbe-c686-4d62-8c57-5036aad3ff68?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | New York (Remote) | Remote | $150k–$175k | Dec 24 |
-| **[Clera](https://jobs.ashbyhq.com/Clera)** | **[Member of Technical Staff, Applied AI](https://interviewchamp.ai/jobs/clera-member-of-technical-staff-applied-ai-3a369799-5b5d-46c0-b63c-5dfb54f6f678?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | New York (Remote) | Remote | $225k–$350k | Dec 24 |
 | **[Truezerotech](https://jobs.lever.co/truezerotech)** | **[Senior Information Engineer (R-00298)](https://interviewchamp.ai/jobs/truezerotech-senior-information-engineer-r-00298-4131cc0d-dcae-4cf7-9729-cd3645ee1800?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | United States (Remote) | Remote |  | Dec 24 |
-| **[Clera](https://jobs.ashbyhq.com/Clera)** | **[Account Executive, Document Solutions](https://interviewchamp.ai/jobs/clera-account-executive-document-solutions-8d7f2521-34eb-491c-b23f-fb01be04e220?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | Boston (Remote) | Remote | $80k–$90k | Dec 24 |
 | **[GitLab](https://gitlab.com)** | **[Solutions Architect - Financial Services](https://interviewchamp.ai/jobs/gitlab-solutions-architect-financial-services-8995480002?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | Remote, United States | Remote | $113k–$159k | Dec 24 |
 | **[Zip](https://jobs.ashbyhq.com/zip)** | **[Staff Software Engineer, Contract Orchestration](https://interviewchamp.ai/jobs/zip-staff-software-engineer-contract-orchestration-de211038-7cd0-4f35-9733-6add73816837?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | San Francisco (Remote) | Remote | $200k–$300k | Dec 24 |
 | **[Kepler](https://jobs.lever.co/kepler)** | **[Director of Sales – US Government](https://interviewchamp.ai/jobs/kepler-director-of-sales-us-government-4b8df942-a0a2-4622-8072-51c71abeecf5?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | United States (Remote) | Remote |  | Dec 24 |
@@ -185,4 +185,4 @@ Remote roles in every field, from employers' own career pages. **21,917 are live
 
 More lists: [Remote Software Engineer Jobs](https://github.com/InterviewChamp-AI-Jobs/Remote-Software-Engineer-Jobs-2026) · [Software Engineer Jobs](https://github.com/InterviewChamp-AI-Jobs/Software-Engineer-Jobs-2026) · [New Grad and Entry-Level Jobs](https://github.com/InterviewChamp-AI-Jobs/New-Grad-Jobs-2026) · [Internships](https://github.com/InterviewChamp-AI-Jobs/Internships-2026)
 
-Updated 2026-12-25 10:51 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
+Updated 2026-12-25 18:52 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
