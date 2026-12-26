@@ -2,9 +2,9 @@
 
 <p align="center"><a href="https://interviewchamp.ai/?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs"><img src="https://interviewchamp.ai/icon.png" width="88" alt="InterviewChamp.AI"></a></p>
 
-Remote roles in every field, from employers' own career pages. **21,920 are live right now.** This list shows the newest 150 posted in the last 7 days and refreshes every few hours.
+Remote roles in every field, from employers' own career pages. **21,918 are live right now.** This list shows the newest 150 posted in the last 7 days and refreshes every few hours.
 
-👉 **See all 21,920, with filters, free and with no login: [interviewchamp.ai/jobs/remote](https://interviewchamp.ai/jobs/remote?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)**
+👉 **See all 21,918, with filters, free and with no login: [interviewchamp.ai/jobs/remote](https://interviewchamp.ai/jobs/remote?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)**
 
 ## Get hired faster with InterviewChamp.AI
 
@@ -32,6 +32,7 @@ Remote roles in every field, from employers' own career pages. **21,920 are live
 
 | Company | Job Title | Location | Work Model | Salary | Date Posted |
 | --- | --- | --- | --- | --- | --- |
+| **[BlueSky Telepsych](https://job-boards.greenhouse.io/blueskytelepsych)** | **[Psychotherapist](https://interviewchamp.ai/jobs/blueskytelepsych-psychotherapist-5337445007?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | United States- Remote | Remote |  | Dec 26 |
 | **[Clera](https://jobs.ashbyhq.com/Clera)** | **[Founding Engineer](https://interviewchamp.ai/jobs/clera-founding-engineer-abfc7dc7-40fe-46a5-956b-58a9be7ed1ad?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | New York (Remote) | Remote | $156k–$182k | Dec 25 |
 | **[Clera](https://jobs.ashbyhq.com/Clera)** | **[Corporate Human Resources Manager](https://interviewchamp.ai/jobs/clera-corporate-human-resources-manager-cbf72c9c-2121-4d2c-bf6d-6fb402096341?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | Pittsburgh (Remote) | Remote | $100k–$110k | Dec 25 |
 | **[Clera](https://jobs.ashbyhq.com/Clera)** | **[Strategic Account Executive, Data Center Liquid Cooling](https://interviewchamp.ai/jobs/clera-strategic-account-executive-data-center-liquid-cooling-03ef32b7-08a7-47bf-ab59-fb0bc8cfb80f?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | United States (Remote) | Remote | $140k–$170k | Dec 25 |
@@ -181,8 +182,7 @@ Remote roles in every field, from employers' own career pages. **21,920 are live
 | **[Delinea](https://jobs.ashbyhq.com/delinea)** | **[Senior Corporate Counsel](https://interviewchamp.ai/jobs/delinea-senior-corporate-counsel-bfa6e757-5852-4d1b-bfa9-5f3690a70f65?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | U.S. Remote | Remote | $242.5k–$312.3k | Dec 23 |
 | **[OpenLoop Health](https://jobs.ashbyhq.com/openloophealth)** | **[Manager, Supply Planning](https://interviewchamp.ai/jobs/openloophealth-manager-supply-planning-83922269-a0c9-423d-a03a-f83c3ca5c196?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | United States - Remote | Remote |  | Dec 23 |
 | **[OpenLoop Health](https://jobs.ashbyhq.com/openloophealth)** | **[Manager, Demand Planning](https://interviewchamp.ai/jobs/openloophealth-manager-demand-planning-b00bbac3-a0f4-4135-851a-835cd6ad5f10?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | United States - Remote | Remote |  | Dec 23 |
-| **[Sofarocean](https://jobs.ashbyhq.com/sofarocean)** | **[Design Engineer](https://interviewchamp.ai/jobs/sofarocean-design-engineer-600a161b-4871-4afb-a203-8cb9550b45a9?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | Bay Area (Remote) | Remote | $150k–$190k | Dec 23 |
 
 More lists: [Remote Software Engineer Jobs](https://github.com/InterviewChamp-AI-Jobs/Remote-Software-Engineer-Jobs-2026) · [Software Engineer Jobs](https://github.com/InterviewChamp-AI-Jobs/Software-Engineer-Jobs-2026) · [New Grad and Entry-Level Jobs](https://github.com/InterviewChamp-AI-Jobs/New-Grad-Jobs-2026) · [Internships](https://github.com/InterviewChamp-AI-Jobs/Internships-2026)
 
-Updated 2026-12-26 01:24 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
+Updated 2026-12-26 10:22 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
