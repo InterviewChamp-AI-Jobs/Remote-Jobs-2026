@@ -2,9 +2,9 @@
 
 <p align="center"><a href="https://interviewchamp.ai/?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs"><img src="https://interviewchamp.ai/icon.png" width="88" alt="InterviewChamp.AI"></a></p>
 
-Remote roles in every field, from employers' own career pages. **21,902 are live right now.** This list shows the newest 150 posted in the last 7 days and refreshes every few hours.
+Remote roles in every field, from employers' own career pages. **21,903 are live right now.** This list shows the newest 150 posted in the last 7 days and refreshes every few hours.
 
-👉 **See all 21,902, with filters, free and with no login: [interviewchamp.ai/jobs/remote](https://interviewchamp.ai/jobs/remote?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)**
+👉 **See all 21,903, with filters, free and with no login: [interviewchamp.ai/jobs/remote](https://interviewchamp.ai/jobs/remote?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)**
 
 ## Get hired faster with InterviewChamp.AI
 
@@ -22,7 +22,10 @@ Remote roles in every field, from employers' own career pages. **21,902 are live
 - [Resume Match Checker](https://interviewchamp.ai/tools/resume-match-checker?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs): Paste your resume and a job description — see your keyword match score and exactly which terms are missing. Runs in your browser.
 - [Interview Question Generator](https://interviewchamp.ai/tools/interview-question-generator?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs): Pick your role, category, and level — get a realistic 8-question practice set with hints on what interviewers listen for.
 - [STAR Answer Builder](https://interviewchamp.ai/tools/star-answer-builder?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs): Turn rough notes into a structured, speakable behavioral answer with live coaching flags and a speaking-time meter.
-- [Hourly to Salary Calculator](https://interviewchamp.ai/tools/hourly-to-salary?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs): Convert an hourly rate to annual, monthly, and biweekly pay instantly — plus per-rate breakdowns from $15 to $150.
+- [Ghost Job Detector](https://interviewchamp.ai/tools/ghost-job-detector?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs): Score any posting 0–100 for ghost-job risk using survival benchmarks from 25,608 tech listings across 1,681 companies.
+- [Offer Negotiation Calculator](https://interviewchamp.ai/tools/offer-negotiation-calculator?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs): Break down base, bonus, 4-year RSU vesting, and hourly pay — then generate a polite counter-offer email script.
+- [ATS Resume Roaster](https://interviewchamp.ai/tools/resume-roaster?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs): Grade your standalone resume on 7 deterministic ATS rules\: metrics density, action verbs, buzzwords, length, and formatting.
+- [Hourly to Salary Calculator](https://interviewchamp.ai/tools/hourly-to-salary?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs): Convert an hourly rate to annual, monthly, and biweekly pay instantly.
 - [Annotated Resume Example](https://interviewchamp.ai/tools/resume-example?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs): A real one-page resume with every section explained — headline, bullets, skills — plus a free .docx you can edit.
 - [Thank-You Email Generator](https://interviewchamp.ai/tools/thank-you-email-generator?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs): Build a short, specific post-interview thank-you note in 30 seconds. No signup, nothing stored or sent.
 - [Online Code Compiler](https://interviewchamp.ai/compiler?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs): Run code in your browser across popular languages — handy for whiteboard prep and quick scratch work.
@@ -32,6 +35,8 @@ Remote roles in every field, from employers' own career pages. **21,902 are live
 
 | Company | Job Title | Location | Work Model | Salary | Date Posted |
 | --- | --- | --- | --- | --- | --- |
+| **[Cotulla Education](https://job-boards.greenhouse.io/cotullaeducation)** | **[Registrar Operations Specialist](https://interviewchamp.ai/jobs/cotullaeducation-registrar-operations-specialist-5513618008?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | Remote | Remote |  | Dec 27 |
+| **[Perplexity](https://jobs.ashbyhq.com/Perplexity)** | **[AI Insights Lead](https://interviewchamp.ai/jobs/perplexity-ai-insights-lead-e0a58c4c-aabe-47c5-b5da-d5ce9ee657c2?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | San Francisco (Remote) | Remote | $250k–$350k | Dec 26 |
 | **[Openart](https://jobs.ashbyhq.com/openart)** | **[Senior Integrated Marketing Manager](https://interviewchamp.ai/jobs/openart-senior-integrated-marketing-manager-f2c93643-ed77-4cde-b160-541046dad5b7?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | San Carlos, California, USA (Remote) | Remote | $150k–$180k | Dec 26 |
 | **[Clera](https://jobs.ashbyhq.com/Clera)** | **[Chief of Staff to the CEO](https://interviewchamp.ai/jobs/clera-chief-of-staff-to-the-ceo-690ae22b-24fe-4414-9edd-bab455e3ad2d?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | New York (Remote) | Remote | $150k–$225k | Dec 26 |
 | **[Clera](https://jobs.ashbyhq.com/Clera)** | **[Regional VP of Sales, West](https://interviewchamp.ai/jobs/clera-regional-vp-of-sales-west-c37ae633-7c7c-43ad-8b73-84126e6aa2e0?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | Chicago (Remote) | Remote |  | Dec 26 |
@@ -180,9 +185,7 @@ Remote roles in every field, from employers' own career pages. **21,902 are live
 | **[Harvey](https://jobs.ashbyhq.com/harvey)** | **[Contracts Manager](https://interviewchamp.ai/jobs/harvey-contracts-manager-5ff0f7ba-fb2c-4a8d-9ffc-8fd6b4d18cde?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | Dallas (Remote) | Remote | $120k–$180k | Dec 23 |
 | **[Subzero](https://jobs.ashbyhq.com/subzero)** | **[Senior Site Reliability Engineer](https://interviewchamp.ai/jobs/subzero-senior-site-reliability-engineer-5416f240-8ff8-4bd9-9b1a-720d7f6959f0?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | Remote | Remote | $195k–$235k | Dec 23 |
 | **[Baseten](https://baseten.com)** | **[G&amp;A Recruiter](https://interviewchamp.ai/jobs/baseten-g-a-recruiter-71c0df96-5c90-4afe-b818-e9d5fdd6af2f?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | San Francisco (Remote) | Remote | $160k–$210k | Dec 23 |
-| **[Delinea](https://jobs.ashbyhq.com/delinea)** | **[Senior Corporate Counsel](https://interviewchamp.ai/jobs/delinea-senior-corporate-counsel-bfa6e757-5852-4d1b-bfa9-5f3690a70f65?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | U.S. Remote | Remote | $242.5k–$312.3k | Dec 23 |
-| **[OpenLoop Health](https://jobs.ashbyhq.com/openloophealth)** | **[Manager, Supply Planning](https://interviewchamp.ai/jobs/openloophealth-manager-supply-planning-83922269-a0c9-423d-a03a-f83c3ca5c196?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | United States - Remote | Remote |  | Dec 23 |
 
 More lists: [Remote Software Engineer Jobs](https://github.com/InterviewChamp-AI-Jobs/Remote-Software-Engineer-Jobs-2026) · [Software Engineer Jobs](https://github.com/InterviewChamp-AI-Jobs/Software-Engineer-Jobs-2026) · [New Grad and Entry-Level Jobs](https://github.com/InterviewChamp-AI-Jobs/New-Grad-Jobs-2026) · [Internships](https://github.com/InterviewChamp-AI-Jobs/Internships-2026)
 
-Updated 2026-12-26 22:09 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
+Updated 2026-12-27 06:07 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
