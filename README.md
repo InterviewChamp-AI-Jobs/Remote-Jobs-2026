@@ -2,9 +2,9 @@
 
 <p align="center"><a href="https://interviewchamp.ai/?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs"><img src="https://interviewchamp.ai/icon.png" width="88" alt="InterviewChamp.AI"></a></p>
 
-Remote roles in every field, from employers' own career pages. **21,815 are live right now.** This list shows the newest 150 posted in the last 7 days and refreshes every few hours.
+Remote roles in every field, from employers' own career pages. **21,759 are live right now.** This list shows the newest 150 posted in the last 7 days and refreshes every few hours.
 
-👉 **See all 21,815, with filters, free and with no login: [interviewchamp.ai/jobs/remote](https://interviewchamp.ai/jobs/remote?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)**
+👉 **See all 21,759, with filters, free and with no login: [interviewchamp.ai/jobs/remote](https://interviewchamp.ai/jobs/remote?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)**
 
 ## Get hired faster with InterviewChamp.AI
 
@@ -35,6 +35,8 @@ Remote roles in every field, from employers' own career pages. **21,815 are live
 
 | Company | Job Title | Location | Work Model | Salary | Date Posted |
 | --- | --- | --- | --- | --- | --- |
+| **[Northpoint Recovery Holdings, LLC](https://job-boards.greenhouse.io/northpointrecoveryholdingsllc)** | **[Admissions Representative](https://interviewchamp.ai/jobs/northpointrecoveryholdingsllc-admissions-representative-5519950008?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | Meridian, ID; Remote | Remote | From $100k | Dec 27 |
+| **[Omnea](https://jobs.ashbyhq.com/Omnea)** | **[Customer Marketer](https://interviewchamp.ai/jobs/omnea-customer-marketer-0b0b8df3-d546-4a5e-b006-067956e7172a?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | New York (Remote) | Remote | $130k–$180k | Dec 27 |
 | **[Clera](https://jobs.ashbyhq.com/Clera)** | **[Head of Customer Success](https://interviewchamp.ai/jobs/clera-head-of-customer-success-6f3653cf-30e1-42a3-b423-935e1cce1fb9?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | Chicago (Remote) | Remote | $150k–$175k | Dec 27 |
 | **[Clera](https://jobs.ashbyhq.com/Clera)** | **[Member of Technical Staff](https://interviewchamp.ai/jobs/clera-member-of-technical-staff-30240d3a-6466-44c3-a74f-520117ff2b27?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | New York (Remote) | Remote |  | Dec 27 |
 | **[Clera](https://jobs.ashbyhq.com/Clera)** | **[Senior Agent Engineer](https://interviewchamp.ai/jobs/clera-senior-agent-engineer-318ace4c-f2b3-4cd1-b75b-ac42e645405c?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | Palo Alto (Remote) | Remote |  | Dec 27 |
@@ -183,9 +185,7 @@ Remote roles in every field, from employers' own career pages. **21,815 are live
 | **[Clarity Pediatrics](https://jobs.ashbyhq.com/claritypediatrics)** | **[Growth GM \| Arizona, Washington, or Illinois](https://interviewchamp.ai/jobs/claritypediatrics-growth-gm-arizona-washington-or-illinois-250467f8-c2be-4a42-b633-836f4357866b?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | Phoenix (Remote) | Remote | $155k–$185k | Dec 23 |
 | **[Clarity Pediatrics](https://jobs.ashbyhq.com/claritypediatrics)** | **[Growth GM \| California](https://interviewchamp.ai/jobs/claritypediatrics-growth-gm-california-49c737de-48b3-40c0-81df-20ef8afbe7fb?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | California (Remote) | Remote | $155k–$185k | Dec 23 |
 | **[Outside](https://www.outsideinc.com)** | **[Sales Development Representative – Outdoor &amp; Active Lifestyle Media](https://interviewchamp.ai/jobs/outside-sales-development-representative-outdoor-active-lifestyle-media-5518877008?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | Remote | Remote | $45k–$55k | Dec 23 |
-| **[Abby Care](https://jobs.ashbyhq.com/abby-care)** | **[Family Support Associate](https://interviewchamp.ai/jobs/abby-care-family-support-associate-28bdfe88-a37f-480d-a292-c4024d4257b0?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | Indianapolis, Indiana, United States (Remote) | Remote | $55k–$71k | Dec 23 |
-| **[Openart](https://jobs.ashbyhq.com/openart)** | **[AI Software Engineer](https://interviewchamp.ai/jobs/openart-ai-software-engineer-8e6e5f2b-c25f-4690-b442-8e515d960a44?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | San Carlos, California, USA (Remote) | Remote | $160k–$200k | Dec 23 |
 
 More lists: [Remote Software Engineer Jobs](https://github.com/InterviewChamp-AI-Jobs/Remote-Software-Engineer-Jobs-2026) · [Software Engineer Jobs](https://github.com/InterviewChamp-AI-Jobs/Software-Engineer-Jobs-2026) · [New Grad and Entry-Level Jobs](https://github.com/InterviewChamp-AI-Jobs/New-Grad-Jobs-2026) · [Internships](https://github.com/InterviewChamp-AI-Jobs/Internships-2026)
 
-Updated 2026-12-27 19:53 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
+Updated 2026-12-28 01:24 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
