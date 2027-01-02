@@ -2,9 +2,9 @@
 
 <p align="center"><a href="https://interviewchamp.ai/?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs"><img src="https://interviewchamp.ai/icon.png" width="88" alt="InterviewChamp.AI"></a></p>
 
-Remote roles in every field, from employers' own career pages. **21,327 are live right now.** This list shows the newest 150 posted in the last 7 days and refreshes every few hours.
+Remote roles in every field, from employers' own career pages. **21,324 are live right now.** This list shows the newest 150 posted in the last 7 days and refreshes every few hours.
 
-👉 **See all 21,327, with filters, free and with no login: [interviewchamp.ai/jobs/remote](https://interviewchamp.ai/jobs/remote?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)**
+👉 **See all 21,324, with filters, free and with no login: [interviewchamp.ai/jobs/remote](https://interviewchamp.ai/jobs/remote?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)**
 
 ## Get hired faster with InterviewChamp.AI
 
@@ -70,6 +70,7 @@ Remote roles in every field, from employers' own career pages. **21,327 are live
 | **[Cadence Health](https://job-boards.greenhouse.io/cadencehealth)** | **[Medical Assistant](https://interviewchamp.ai/jobs/cadencehealth-medical-assistant-4739507006?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | Remote | Remote |  | Dec 31 |
 | **[Cadence Health](https://job-boards.greenhouse.io/cadencehealth)** | **[Bilingual/Spanish Speaking Medical Assistant](https://interviewchamp.ai/jobs/cadencehealth-bilingual-spanish-speaking-medical-assistant-4739527006?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | Remote | Remote |  | Dec 31 |
 | **[Chomps](https://job-boards.greenhouse.io/chompscareers)** | **[Associate, AR](https://interviewchamp.ai/jobs/chompscareers-associate-ar-5342063007?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | Remote | Remote | $80k–$85k | Dec 31 |
+| **[Grail Talent](https://grailtalent-1730296269.teamtailor.com)** | **[Creator Manager- New York, USA](https://interviewchamp.ai/jobs/grailtalent-1730296269-creator-manager-new-york-usa-8958275?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | New York, United States (Remote) | Remote |  | Dec 31 |
 | **[ClickUp](https://clickup.com)** | **[Senior Solutions Engineer \| Commercial](https://interviewchamp.ai/jobs/clickup-senior-solutions-engineer-commercial-9d8d9598-1367-4626-877f-800440e0172d?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | United States - San Diego Office (Remote) | Remote | $160k–$210k | Dec 31 |
 | **[ClickUp](https://clickup.com)** | **[Manager, AI Deployment](https://interviewchamp.ai/jobs/clickup-manager-ai-deployment-35de962f-b2ee-4b03-b768-82b24012144e?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | United States - San Diego Office (Remote) | Remote | $140k–$195k | Dec 31 |
 | **[Tomo Mortgage](https://jobs.ashbyhq.com/tomo)** | **[Loan Advisor (Las Vegas)](https://interviewchamp.ai/jobs/tomo-loan-advisor-las-vegas-0ad805ce-f4d6-4c51-a8d6-41e33c0eef2c?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | Las Vegas, NV, United States (Remote) | Remote | $200k–$400k | Dec 31 |
@@ -184,8 +185,7 @@ Remote roles in every field, from employers' own career pages. **21,327 are live
 | **[Karat](https://job-boards.greenhouse.io/karat)** | **[Associate General Counsel (United States)](https://interviewchamp.ai/jobs/karat-associate-general-counsel-united-states-9004137002?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | Remote (United States - Select States) | Remote | $225k–$247.5k | Dec 30 |
 | **[Nemean Solutions LLC](https://recruiting.paylocity.com)** | **[Recruiting Coordinator / Sourcer](https://interviewchamp.ai/jobs/nemean-solutions-llc-recruiting-coordinator-sourcer-4764019?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | Remote | Remote | $50k–$60k | Dec 30 |
 | **[Lyra Technology Group](https://job-boards.greenhouse.io/lyratechgroup)** | **[Security &amp; GRC Program Manager](https://interviewchamp.ai/jobs/lyratechgroup-security-grc-program-manager-5522046008?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | Remote | Remote | $105k–$125k | Dec 30 |
-| **[OLLY](https://job-boards.greenhouse.io/olly)** | **[Senior Financial Analyst, Financial Planning &amp; Analysis](https://interviewchamp.ai/jobs/olly-senior-financial-analyst-financial-planning-analysis-4767652005?utm_source=github&utm_medium=referral&utm_campaign=remote_jobs)** | Remote | Remote | $82.9k–$97.3k | Dec 30 |
 
 More lists: [Remote Software Engineer Jobs](https://github.com/InterviewChamp-AI-Jobs/Remote-Software-Engineer-Jobs-2026) · [Software Engineer Jobs](https://github.com/InterviewChamp-AI-Jobs/Software-Engineer-Jobs-2026) · [New Grad and Entry-Level Jobs](https://github.com/InterviewChamp-AI-Jobs/New-Grad-Jobs-2026) · [Internships](https://github.com/InterviewChamp-AI-Jobs/Internships-2026)
 
-Updated 2027-01-01 23:53 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
+Updated 2027-01-02 06:50 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
